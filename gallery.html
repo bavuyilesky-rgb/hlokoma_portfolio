@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | HLOKOMA®</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-navbar">
+    <a href="index.html" class="brand-logo">HLOKOMA®</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-trigger" onclick="toggleMenu()" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div id="fullMenu" class="full-menu">
+    <div class="menu-header">
+      <span class="brand-logo">HLOKOMA®</span>
+      <button class="close-btn" onclick="toggleMenu()">&times;</button>
+    </div>
+    <div class="menu-content">
+      <ul class="nav-giant-links">
+        <li><a href="index.html" onclick="toggleMenu()">1. Home</a></li>
+        <li><a href="about.html" onclick="toggleMenu()">2. About Me</a></li>
+        <li><a href="hobbies.html" onclick="toggleMenu()">3. Hobbies</a></li>
+        <li><a href="gallery.html" onclick="toggleMenu()">4. Gallery</a></li>
+        <li><a href="contact.html" onclick="toggleMenu()">5. Contact</a></li>
+      </ul>
+      <div class="menu-meta">
+        <div><h4>Gallery</h4><p>Awards, Hackathons &amp; Milestones</p></div>
+        <div><h4>Local Time</h4><p id="liveClock">00:00:00</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <span class="section-tag reveal">Interactive Media</span>
+    <h1 class="section-title reveal">GALLERY &amp; HIGHLIGHTS</h1>
+
+    <!-- Interactive JavaScript Slideshow -->
+    <div class="slideshow-container reveal">
+      <img class="slide active" src="src/certificatepic.jpg" alt="Samsung Innovation Campus 2nd Place">
+      <img class="slide" src="src/cortex_win.jpeg" alt="Cortex Hub Eastern Cape Inter-Varsity Hackathon 3rd Place">
+      <img class="slide" src="src/inovation week.jpg" alt="SA Innovation Week Showcase">
+      <img class="slide" src="src/gradstage.jpg" alt="Walter Sisulu University Graduation Stage">
+      <img class="slide" src="src/basketball.jpg" alt="Basketball Court">
+    </div>
+
+    <div class="slideshow-controls reveal">
+      <button class="btn-arrow" onclick="changeSlide(-1)">&larr; Previous Photo</button>
+      <button class="btn-arrow orange" onclick="changeSlide(1)">Next Photo &rarr;</button>
+    </div>
+
+    <div class="media-grid">
+      <!-- Slot 1: Samsung Award -->
+      <div class="media-card reveal">
+        <div class="media-card-img-wrap">
+          <img src="src/certificatepic.jpg" alt="Samsung Award">
+        </div>
+        <div class="media-body">
+          <h3>Samsung Innovation Campus</h3>
+          <p>Receiving 2nd place honors for Python programming, data cleaning, and statistical visualization.</p>
+        </div>
+      </div>
+
+      <!-- Slot 2: Cortex Hub Hackathon Win -->
+      <div class="media-card reveal delay-1">
+        <div class="media-card-img-wrap">
+          <img src="src/cortex_win.jpeg" alt="Cortex Hub Eastern Cape Inter-Varsity Hackathon Win">
+        </div>
+        <div class="media-body">
+          <h3>Cortex Hub EC Inter-Varsity Hackathon (3rd Place)</h3>
+          <p>Winning 3rd place at the Cortex Hub Eastern Cape Inter-Varsity Hackathon for innovative software development.</p>
+        </div>
+      </div>
+
+      <!-- Slot 3: SA Innovation Week -->
+      <div class="media-card reveal delay-2">
+        <div class="media-card-img-wrap">
+          <img src="src/sa_innovation_week.jpg" alt="SA Innovation Week">
+        </div>
+        <div class="media-body">
+          <h3>SA Innovation Week Showcase</h3>
+          <p>Participating in pitch showcases, tech exhibitions, and networking sessions during SA Innovation Week.</p>
+        </div>
+      </div>
+
+      <!-- Slot 4: WSU Graduation Stage -->
+      <div class="media-card reveal">
+        <div class="media-card-img-wrap">
+          <img src="src/graduation_stage.jpg" alt="Graduation Stage">
+        </div>
+        <div class="media-body">
+          <h3>WSU Graduation Stage</h3>
+          <p>Conferral of the Diploma in ICT in Applications Development at Walter Sisulu University.</p>
+        </div>
+      </div>
+
+      <!-- Slot 5: Developer Portrait -->
+      <div class="media-card reveal delay-1">
+        <div class="media-card-img-wrap">
+          <img src="src/profile.jpg" alt="Hlokoma Portrait">
+        </div>
+        <div class="media-body">
+          <h3>Developer Portrait</h3>
+          <p>Focused on building clean, accessible digital products in Mthatha.</p>
+        </div>
+      </div>
+
+      <!-- Slot 6: Basketball -->
+      <div class="media-card reveal delay-2">
+        <div class="media-card-img-wrap">
+          <img src="src/basketball.jpg" alt="Basketball Court">
+        </div>
+        <div class="media-body">
+          <h3>Court &amp; Conditioning</h3>
+          <p>Staying sharp on the outdoor basketball court between software sprints.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-giant-logo">HLOKOMA®</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

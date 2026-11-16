@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | HLOKOMA®</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-navbar">
+    <a href="index.html" class="brand-logo">HLOKOMA®</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="menu-trigger" onclick="toggleMenu()" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div id="fullMenu" class="full-menu">
+    <div class="menu-header">
+      <span class="brand-logo">HLOKOMA®</span>
+      <button class="close-btn" onclick="toggleMenu()">&times;</button>
+    </div>
+    <div class="menu-content">
+      <ul class="nav-giant-links">
+        <li><a href="index.html" onclick="toggleMenu()">1. Home</a></li>
+        <li><a href="about.html" onclick="toggleMenu()">2. About Me</a></li>
+        <li><a href="hobbies.html" onclick="toggleMenu()">3. Hobbies</a></li>
+        <li><a href="gallery.html" onclick="toggleMenu()">4. Gallery</a></li>
+        <li><a href="contact.html" onclick="toggleMenu()">5. Contact</a></li>
+      </ul>
+      <div class="menu-meta">
+        <div><h4>Direct Line</h4><p>082 232 0791</p></div>
+        <div><h4>Local Time</h4><p id="liveClock">00:00:00</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <!-- Interactive Collaboration Mode Switcher (No money values) -->
+    <div class="reveal" style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
+      <div>
+        <span class="section-tag">How We Can Work Together</span>
+        <h2 style="font-size: clamp(1.6rem, 3.5vw, 2.4rem); font-weight: 900; text-transform: uppercase;">COLLABORATION FOCUS</h2>
+      </div>
+      <div style="background: #e2e4e8; padding: 4px; border-radius: 8px; display: inline-flex;">
+        <button id="tabPartner" onclick="switchScope('partner')" style="border: none; padding: 0.5rem 1rem; font-weight: 800; cursor: pointer; border-radius: 6px; background: transparent; color: var(--text-dark);">TEAM &amp; DATA</button>
+        <button id="tabBuild" onclick="switchScope('build')" style="border: none; padding: 0.5rem 1rem; font-weight: 800; cursor: pointer; border-radius: 6px; background: var(--text-dark); color: #fff;">PRODUCT BUILD</button>
+      </div>
+    </div>
+
+    <div class="reveal" style="background: var(--black); color: #fff; padding: clamp(1.5rem, 3.5vw, 2.5rem); border-radius: var(--radius); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 3.5rem;">
+      <div>
+        <span id="scopeSubtitle" style="color: var(--orange); font-weight: 800; font-size: 0.82rem; text-transform: uppercase;">End-to-End Engineering</span>
+        <div style="margin-top: 0.35rem;">
+          <span id="scopeTitle" style="font-size: clamp(1.6rem, 3.5vw, 2.4rem); font-weight: 900;">FULL-STACK PRODUCT BUILD</span>
+        </div>
+        <p id="scopeDesc" style="color: #9ca3af; font-size: 0.92rem; margin-top: 0.4rem;">Includes responsive UI/UX design, e-commerce store setup (like Hooked By Lina), database architecture, and deployment.</p>
+      </div>
+      <a href="#contactForm" class="btn-arrow orange">Start Discussion &rarr;</a>
+    </div>
+
+    <!-- Contact Form Banner -->
+    <div class="cta-banner reveal">
+      <div>
+        <span class="section-tag dark">Get In Touch</span>
+        <h2>LET'S BUILD SOMETHING GREAT</h2>
+        <p style="color: #9ca3af; margin-top: 1.2rem; font-size: 1rem;">
+          Reach out for software development opportunities, online store builds, mobile apps, or data analysis collaborations.
+        </p>
+        <div style="margin-top: 1.8rem; font-weight: 700; line-height: 1.8;">
+          <p>Phone: 082 232 0791</p>
+          <p>Email: hlokomamtshelwane903@gmail.com</p>
+          <p>Location: Mthatha, Eastern Cape</p>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <form id="contactForm" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="senderName">Full Name</label>
+            <input type="text" id="senderName" placeholder="Enter your name">
+          </div>
+          <div class="form-group">
+            <label for="senderEmail">Email Address</label>
+            <input type="email" id="senderEmail" placeholder="Enter your email">
+          </div>
+          <div class="form-group">
+            <label for="senderMsg">Message or Project Details</label>
+            <textarea id="senderMsg" rows="4" placeholder="Tell me about your project or inquiry..."></textarea>
+          </div>
+          <p id="formFeedback" style="font-weight: 700; margin-bottom: 0.85rem; font-size: 0.9rem;"></p>
+          <button type="submit" class="btn-arrow orange" style="width: 100%;">SEND MESSAGE &rarr;</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-giant-logo">HLOKOMA®</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

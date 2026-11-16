@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hobbies | HLOKOMA®</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-navbar">
+    <a href="index.html" class="brand-logo">HLOKOMA®</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="hobbies.html" class="active">Hobbies</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-trigger" onclick="toggleMenu()" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div id="fullMenu" class="full-menu">
+    <div class="menu-header">
+      <span class="brand-logo">HLOKOMA®</span>
+      <button class="close-btn" onclick="toggleMenu()">&times;</button>
+    </div>
+    <div class="menu-content">
+      <ul class="nav-giant-links">
+        <li><a href="index.html" onclick="toggleMenu()">1. Home</a></li>
+        <li><a href="about.html" onclick="toggleMenu()">2. About Me</a></li>
+        <li><a href="hobbies.html" onclick="toggleMenu()">3. Hobbies</a></li>
+        <li><a href="gallery.html" onclick="toggleMenu()">4. Gallery</a></li>
+        <li><a href="contact.html" onclick="toggleMenu()">5. Contact</a></li>
+      </ul>
+      <div class="menu-meta">
+        <div><h4>Passions</h4><p>Basketball, Game Dev &amp; Visual Art</p></div>
+        <div><h4>Local Time</h4><p id="liveClock">00:00:00</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <span class="section-tag reveal">Interests &amp; Recreation</span>
+    <h1 class="section-title reveal">HOBBIES &amp; CREATIVE PURSUITS</h1>
+
+    <div class="media-grid">
+      <div class="media-card reveal">
+        <div class="media-card-img-wrap">
+          <img src="src/team.jpg" alt="Outdoor Basketball Court">
+        </div>
+        <div class="media-body">
+          <h3>1. Basketball</h3>
+          <p>Demonstrates leadership, court awareness, and team-building skills under pressure.</p>
+        </div>
+      </div>
+
+      <div class="media-card reveal delay-1">
+        <div class="media-card-img-wrap">
+          <img src="src/game.jpeg" alt="Making Video Games">
+        </div>
+        <div class="media-body">
+          <h3>2. Making Video Games</h3>
+          <p>Combining coding and creativity in Java and C# (Unity) to design, debug, and refine interactive gameplay mechanics.</p>
+        </div>
+      </div>
+
+      <div class="media-card reveal delay-2">
+        <div class="media-card-img-wrap">
+          <img src="src/drawing.jpg" alt="Drawing and Visual Design">
+        </div>
+        <div class="media-body">
+          <h3>3. Drawing &amp; Visualization</h3>
+          <p>Practicing creative illustration and spatial design, which directly elevates my front-end UI/UX layouts.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-giant-logo">HLOKOMA®</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

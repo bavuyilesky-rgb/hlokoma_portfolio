@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | HLOKOMA®</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="top-navbar">
+    <a href="index.html" class="brand-logo">HLOKOMA®</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">About Me</a></li>
+      <li><a href="family.html">Family</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-trigger" onclick="toggleMenu()" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <div id="fullMenu" class="full-menu">
+    <div class="menu-header">
+      <span class="brand-logo">HLOKOMA®</span>
+      <button class="close-btn" onclick="toggleMenu()">&times;</button>
+    </div>
+    <div class="menu-content">
+      <ul class="nav-giant-links">
+        <li><a href="index.html" onclick="toggleMenu()">1. Home</a></li>
+        <li><a href="about.html" onclick="toggleMenu()">2. About Me</a></li>
+        <li><a href="hobbies.html" onclick="toggleMenu()">3. Hobbies</a></li>
+        <li><a href="gallery.html" onclick="toggleMenu()">4. Gallery</a></li>
+        <li><a href="contact.html" onclick="toggleMenu()">5. Contact</a></li>
+      </ul>
+      <div class="menu-meta">
+        <div><h4>Email</h4><p>hlokomamtshelwane903@gmail.com</p></div>
+        <div><h4>Phone</h4><p>082 232 0791</p></div>
+        <div><h4>Local Time</h4><p id="liveClock">00:00:00</p></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="section">
+    <span class="section-tag reveal">Biography &amp; Credentials</span>
+    <h1 class="section-title reveal">ABOUT HLOKOMA MTSHELWANE</h1>
+
+    <div class="metrics-row">
+      <div class="reveal">
+        <p style="font-size: 1.08rem; margin-bottom: 1.2rem;">
+          I am a passionate programmer focused on creating innovative software solutions for real-world impact. From e-commerce platforms to community data systems, I build clean, reliable digital products.
+        </p>
+        <p style="color: var(--text-muted); margin-bottom: 1.2rem;">
+          At Walter Sisulu University, I served as a peer tutor in the FEIBET Sinawe Tutorship program, guiding students through coding, debugging, and software implementation.
+        </p>
+        <h3 style="font-size: 1rem; text-transform: uppercase; margin-bottom: 0.5rem;">Core Technical Stack:</h3>
+        <ul style="margin-left: 1.2rem; color: var(--text-muted);">
+          <li><strong>Languages:</strong> Java, C#, Python, HTML5, CSS3, JavaScript, Dart/Flutter, Kotlin</li>
+          <li><strong>Data &amp; Analytics:</strong> Data Cleaning, Time Series Forecasting, Heatmaps, Scatter Plots</li>
+          <li><strong>Spoken Languages:</strong> English &amp; IsiXhosa</li>
+        </ul>
+      </div>
+      <div class="reveal delay-1" style="display: flex; justify-content: center;">
+        <img src="src/inovation week.jpg" alt="Hlokoma Mtshelwane" class="hero-img">
+      </div>
+    </div>
+
+    <h2 class="reveal" style="margin-top: 3.5rem; font-size: 1.6rem; font-weight: 900; text-transform: uppercase;">Education &amp; Experience Table</h2>
+    <div class="table-wrap reveal">
+      <table>
+        <thead>
+          <tr>
+            <th>Period</th>
+            <th>Qualification / Role</th>
+            <th>Institution</th>
+            <th>Key Highlights</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>01/2023 – 12/2025</strong></td>
+            <td>Diploma in ICT in Applications Development</td>
+            <td>Walter Sisulu University</td>
+            <td>Software engineering, databases, &amp; full-stack app development</td>
+          </tr>
+          <tr>
+            <td><strong>06/2025 – 12/2025</strong></td>
+            <td>Samsung Innovation Campus</td>
+            <td>Walter Sisulu University</td>
+            <td><strong>2nd Place Winner</strong> — Python, data cleaning &amp; visualization</td>
+          </tr>
+          <tr>
+            <td><strong>03/2025 – 10/2025</strong></td>
+            <td>FEIBET Sinawe Peer Tutor</td>
+            <td>Walter Sisulu University</td>
+            <td>Individual &amp; group tutoring in coding and debugging</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 class="reveal" style="margin: 3.5rem 0 1.5rem; font-size: 1.6rem; font-weight: 900; text-transform: uppercase;">Development Workflow</h2>
+    <div class="process-grid">
+      <div class="process-box reveal">
+        <div class="step-num">01.</div>
+        <h4>Discovery</h4>
+        <p>Mapping client requirements, user stories, and database schemas.</p>
+      </div>
+      <div class="process-box reveal delay-1">
+        <div class="step-num">02.</div>
+        <h4>UI/UX Design</h4>
+        <p>Wireframing responsive interfaces that fit every screen cleanly.</p>
+      </div>
+      <div class="process-box reveal delay-2">
+        <div class="step-num">03.</div>
+        <h4>Engineering</h4>
+        <p>Writing modular code in Python, Java, C#, or web technologies.</p>
+      </div>
+      <div class="process-box reveal delay-3">
+        <div class="step-num">04.</div>
+        <h4>Testing &amp; Launch</h4>
+        <p>Debugging, validating forms, and deploying reliable builds.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p style="font-size: 1.1rem; font-weight: 800;">hlokomamtshelwane903@gmail.com</p>
+        <p style="color: var(--text-muted);">082 232 0791 | Mthatha, Eastern Cape</p>
+      </div>
+      <div class="footer-giant-logo">HLOKOMA®</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

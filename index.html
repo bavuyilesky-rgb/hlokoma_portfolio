@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HLOKOMA® | Applications Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- TOP ORANGE NAVBAR -->
+  <header class="top-navbar">
+    <a href="index.html" class="brand-logo">HLOKOMA®</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="menu-trigger" onclick="toggleMenu()" aria-label="Toggle Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- FULLSCREEN OVERLAY MENU -->
+  <div id="fullMenu" class="full-menu">
+    <div class="menu-header">
+      <span class="brand-logo">HLOKOMA®</span>
+      <button class="close-btn" onclick="toggleMenu()" aria-label="Close Menu">&times;</button>
+    </div>
+    <div class="menu-content">
+      <ul class="nav-giant-links">
+        <li><a href="index.html" onclick="toggleMenu()">1. Home</a></li>
+        <li><a href="about.html" onclick="toggleMenu()">2. About Me</a></li>
+        <li><a href="hobbies.html" onclick="toggleMenu()">3. Hobbies</a></li>
+        <li><a href="gallery.html" onclick="toggleMenu()">4. Gallery</a></li>
+        <li><a href="contact.html" onclick="toggleMenu()">5. Contact</a></li>
+      </ul>
+      <div class="menu-meta">
+        <div>
+          <h4>Contact Phone</h4>
+          <p>082 232 0791</p>
+        </div>
+        <div>
+          <h4>Direct Email</h4>
+          <p>hlokomamtshelwane903@gmail.com</p>
+        </div>
+        <div>
+          <h4>Hometown</h4>
+          <p>Mthatha, Eastern Cape, South Africa</p>
+        </div>
+        <div>
+          <h4>Local Time</h4>
+          <p id="liveClock">00:00:00</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="hero-giant-bg">HLOKOMA</div>
+
+    <div class="hero-main">
+      <div class="hero-tagline reveal">
+        I DESIGN AND ENGINEER DATA-DRIVEN DIGITAL PRODUCTS, E-COMMERCE PLATFORMS, AND SCALABLE APPLICATIONS.
+      </div>
+      <div class="hero-image-wrap reveal delay-1">
+        <img src="src/profile.jpg" alt="Hlokoma Mtshelwane" class="hero-img">
+      </div>
+      <div class="hero-badge-card reveal delay-2">
+        <img src="src/SIC.jpg" alt="Award-Winning Innovator">
+        <div class="hero-badge-label">
+          <span>2nd Place Samsung</span>
+          <span style="color: var(--orange);">3rd Place Cortex Hub</span>
+        </div>
+        <p style="font-weight: 800; font-size: 0.88rem; margin-top: 0.3rem;">Award-Winning Tech Innovator</p>
+      </div>
+    </div>
+
+    <div class="hero-bottom reveal">
+      <div>
+        <span style="font-weight: 800; opacity: 0.85; font-size: 0.9rem;">©2026 PORTFOLIO</span>
+        <h1 class="hero-title">HLOKOMA MTSHELWANE</h1>
+      </div>
+      <a href="contact.html" class="hero-talk-pill">
+        <img src="src/profile.jpg" alt="Hlokoma">
+        <div>
+          <div style="font-size: 0.72rem; color: #9ca3af;">Let's Connect</div>
+          <div style="font-weight: 800; font-size: 0.88rem;">Applications Developer &rarr;</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ANIMATED MARQUEE TICKER -->
+  <div class="ticker-banner">
+    <div class="ticker-track">
+      <span><i class="ticker-dot"></i> PYTHON 3</span>
+      <span><i class="ticker-dot"></i> JAVA</span>
+      <span><i class="ticker-dot"></i> C# &amp; UNITY</span>
+      <span><i class="ticker-dot"></i> E-COMMERCE WEB DEV</span>
+      <span><i class="ticker-dot"></i> FLUTTER &amp; DART &amp; KOTLIN</span>
+      <span><i class="ticker-dot"></i> DATA ANALYSIS &amp; VISUALIZATION</span>
+      <span><i class="ticker-dot"></i> HTML5 / CSS3 / JS</span>
+      <span><i class="ticker-dot"></i> PYTHON 3</span>
+      <span><i class="ticker-dot"></i> JAVA</span>
+      <span><i class="ticker-dot"></i> C# &amp; UNITY</span>
+      <span><i class="ticker-dot"></i> E-COMMERCE WEB DEV</span>
+    </div>
+  </div>
+
+  <!-- PERSONAL BIO & METRICS -->
+  <section class="section">
+    <span class="section-tag reveal">Personal Profile</span>
+    <div class="metrics-row">
+      <h2 class="section-title reveal">ENGINEERING IMPACT THROUGH SOFTWARE</h2>
+      <div class="reveal delay-1">
+        <p style="color: var(--text-muted); font-size: 1.05rem;">
+          Passionate programmer from Mthatha holding a Diploma in ICT in Applications Development from Walter Sisulu University. As a <strong>2nd Top Achiever at the Samsung Innovation Campus</strong> and <strong>3rd Place Winner at the Cortex Hub Eastern Cape Inter-Varsity Hackathon</strong>, I build high-converting e-commerce stores, automated management systems, data analytics pipelines, video games, and mobile applications.
+        </p>
+        <div class="stat-group">
+          <div>
+            <div class="stat-number" style="color: var(--orange);">8+</div>
+            <div class="stat-desc">Production Projects</div>
+          </div>
+          <div>
+            <div class="stat-number">2nd</div>
+            <div class="stat-desc">Samsung Innovation Camp</div>
+          </div>
+          <div>
+            <div class="stat-number" style="color: var(--orange);">3rd</div>
+            <div class="stat-desc">Cortex Hub Hackathon</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section class="section" style="padding-top: 0;">
+    <span class="section-tag reveal">Selected Works</span>
+    <h2 class="section-title reveal">FEATURED PROJECTS</h2>
+
+    <!-- Project 1: Hooked By Lina -->
+    <div class="service-row reveal">
+      <div class="service-num">1</div>
+      <div class="service-name">HOOKED BY LINA</div>
+      <div class="service-desc">
+        Full-featured online e-commerce store selling 100% pure handmade crochet items with product catalogs, custom order flows, and mobile-first checkout.
+      </div>
+      <a href="https://bavuyilesky-rgb.github.io/Hooked_By_Lina/" target="_blank" rel="noopener noreferrer" class="btn-arrow orange">Visit Store &rarr;</a>
+    </div>
+
+    <!-- Project 2: Ovations Website -->
+    <div class="service-row reveal">
+      <div class="service-num">2</div>
+      <div class="service-name">OVATIONS WEBSITE</div>
+      <div class="service-desc">
+        High-converting responsive landing page website engineered for Ovations company to boost digital sales and brand engagement.
+      </div>
+      <a href="https://ovationsza.com" target="_blank" rel="noopener noreferrer" class="btn-arrow">View Project &rarr;</a>
+    </div>
+
+    <div class="service-row">
+      <div class="service-num">3</div>
+      <div class="service-name">MDE GUEST HOUSE WEB</div>
+      <div class="service-desc">Responsive website for a guest house, featuring online booking and room availability information.</div>
+      <a href="https://mdeguesthouse.com" target="_blank" class="btn-arrow">View Project &rarr;</a>
+    </div>
+
+
+    <div class="service-row">
+      <div class="service-num">4</div>
+      <div class="service-name">ROCK PAPER SCISSORS GAME</div>
+      <div class="service-desc">Interactive web application for playing the classic Rock Paper Scissors game with AI opponents & friends.</div>
+      <a href="https://moccasin-bear-323754.hostingersite.com/" target="_blank" class="btn-arrow">View Project &rarr;</a>
+    </div>
+
+    <!-- Project 5: Sign Language App -->
+    <div class="service-row reveal">
+      <div class="service-num">5</div>
+      <div class="service-name">SIGN LANGUAGE APP</div>
+      <div class="service-desc">
+        Accessible sign language tutor app offering guided interactive lessons, real-time feedback, and an intuitive educational user interface.
+      </div>
+      <span class="service-num">MOBILE APP</span>
+    </div>
+  
+    <!-- Project 6: CleanDrop -->
+    <div class="service-row reveal">
+      <div class="service-num">6</div>
+      <div class="service-name">CLEANDROP</div>
+      <div class="service-desc">
+        On-demand laundry and blanket care connecting users with nearby laundromats and dry cleaners. Find shops by GPS, submit stain photos for inspection, book 2-hour doorstep pickups, and track couriers with a secure 4-digit handover PIN.
+      </div>
+      <span class="service-num">MOBILE APP</span>
+    </div>
+
+    <!-- Project 7: SafeRoute Community -->
+    <div class="service-row reveal">
+      <div class="service-num">7</div>
+      <div class="service-name">SAFEROUTE SA</div>
+      <div class="service-desc">
+        Real-time campus and neighborhood safety app for reporting crimes and hazards with GPS, viewing danger zones on an interactive map, and accessing emergency contacts and saved alerts offline.
+      </div>
+      <span class="service-num">MOBILE APP</span>
+    </div>
+
+    <!-- Project 8: Jarvis OS -->
+    <div class="service-row reveal">
+      <div class="service-num">8</div>
+      <div class="service-name">JARVIS OS</div>
+      <div class="service-desc">
+        Local, voice-activated desktop assistant powered by Gemini that runs system tasks, manages local files, and retrieves live web data. Wake-word detection, natural speech, and OS-level automation keep workflows accessible from a lightweight terminal.
+      </div>
+      <span class="service-num">DESKTOP ASSISTANT</span>
+    </div>
+
+    <!-- Project 9: AmanziAlert -->
+    <div class="service-row reveal">
+      <div class="service-num">9</div>
+      <div class="service-name">AMANZIALERT SYSTEM</div>
+      <div class="service-desc">
+        Self-monitoring water operations solution designed to detect cooling-line bursts and dry-pump trips before they halt production or boiler turbines, helping protect uptime, equipment, and revenue.
+      </div>
+      <span class="service-num">INDUSTRIAL MONITORING</span>
+    </div>
+  </section>
+
+  <!-- HONORS & AWARDS SECTION -->
+  <section class="black-section">
+    <div style="max-width: 1200px; margin: 0 auto 2.5rem;">
+      <span class="section-tag dark reveal">Honors &amp; Certifications</span>
+      <h2 class="section-title reveal" style="color: #fff; margin-bottom: 0;">RECOGNITION &amp; AWARDS</h2>
+    </div>
+
+    <div class="awards-grid">
+      <div class="award-card highlight reveal">
+        <div>
+          <span style="color: var(--orange); font-weight: 800; font-size: 0.78rem;">2ND PLACE WINNER</span>
+          <h3>SAMSUNG INNOVATION CAMPUS</h3>
+          <p style="color: #9ca3af; font-size: 0.9rem; margin-top: 0.75rem;">
+            Awarded 2nd best performer for excellence in Python programming, complex data cleaning, and statistical visualisation.
+          </p>
+        </div>
+        <div class="award-meta">
+          <span>Walter Sisulu University</span>
+          <span>2025</span>
+        </div>
+      </div>
+
+      <div class="award-card highlight reveal delay-1">
+        <div>
+          <span style="color: var(--orange); font-weight: 800; font-size: 0.78rem;">3RD PLACE WINNER</span>
+          <h3>CORTEX HUB EC INTER-VARSITY HACKATHON</h3>
+          <p style="color: #9ca3af; font-size: 0.9rem; margin-top: 0.75rem;">
+            Secured 3rd place at the Cortex Hub Eastern Cape Inter-Varsity Hackathon for rapid software prototyping and technical innovation.
+          </p>
+        </div>
+        <div class="award-meta">
+          <span>Eastern Cape Inter-Varsity</span>
+          <span>2026</span>
+        </div>
+      </div>
+
+      <div class="award-card reveal delay-2">
+        <div>
+          <span style="color: #9ca3af; font-weight: 800; font-size: 0.78rem;">LEADERSHIP &amp; MENTORSHIP</span>
+          <h3>FEIBET SINAWE TUTORSHIP</h3>
+          <p style="color: #9ca3af; font-size: 0.9rem; margin-top: 0.75rem;">
+            Delivered individual and group tutoring on programming, debugging, and software design best practices.
+          </p>
+        </div>
+        <div class="award-meta">
+          <span>Peer to Peer Certificate</span>
+          <span>2025</span>
+        </div>
+      </div>
+
+      <div class="award-card reveal delay-3">
+        <div>
+          <span style="color: #9ca3af; font-weight: 800; font-size: 0.78rem;">TECHNICAL CREDENTIALS</span>
+          <h3>DIPLOMA, COMPETENCE, JAVA, PYTHON 3 &amp; DATA SCIENCE 101</h3>
+          <p style="color: #9ca3af; font-size: 0.9rem; margin-top: 0.75rem;">
+            Certified in ICT in Applications Development, Coding and Programming, Java Intermediate, Python 3 programming, and foundational Data Science workflows.
+          </p>
+        </div>
+        <div class="award-meta">
+          <span>Verified Certificates</span>
+          <span>2025</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE FAQ -->
+  <section class="section">
+    <span class="section-tag reveal">Interactive Q&amp;A</span>
+    <h2 class="section-title reveal">FREQUENTLY ASKED</h2>
+
+    <div class="accordion reveal">
+      <div class="faq-item open">
+        <button class="faq-question" onclick="toggleFAQ(this)">
+          1. What is Hooked By Lina?
+          <span class="faq-icon">−</span>
+        </button>
+        <div class="faq-answer">
+          Hooked By Lina is a custom-built online store dedicated to selling 100% pure handmade crochet items, designed with a clean product showcase and responsive mobile shopping experience.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFAQ(this)">
+          2. What hackathon and innovation awards have you won?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          Got 2nd Place Best Performer at the Samsung Innovation Campus Course and 3rd Place at the Cortex Hub Eastern Cape Inter-Varsity Hackathon, alongside showcasing at SA Innovation Week.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFAQ(this)">
+          3. What programming languages and tools do you specialise in?
+          <span class="faq-icon">+</span>
+        </button>
+        <div class="faq-answer">
+          I work with Java, C#, Python, HTML5, CSS3, JavaScript, Flutter, Dart and Kotlin, utilising IDEs such as Visual Studio, IntelliJ, PyCharm, Unity, and Android Studio.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <p style="font-weight: 800; font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase;">Direct Contact</p>
+        <p style="font-size: 1.15rem; font-weight: 800;">hlokomamtshelwane903@gmail.com</p>
+        <p style="color: var(--text-muted); font-size: 0.9rem;">082 232 0791 | Mthatha, Eastern Cape</p>
+      </div>
+      <div class="footer-giant-logo">HLOKOMA®</div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 Hlokoma Mtshelwane.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
